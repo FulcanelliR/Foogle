@@ -1,0 +1,1 @@
+This tool was born out of the need to have a sprayer for Google/GSuite. Since it was so unpredictable and difficult to work with the logic and obfuscation layers had to be deep. It is still a WIP, but this was last functioning in latter 2026. It will be updated to better suit obfuscation for better success in 2027.
